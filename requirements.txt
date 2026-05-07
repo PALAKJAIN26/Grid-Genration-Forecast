@@ -1,0 +1,11 @@
+pvlib
+windpowerlib
+pandas
+numpy
+duckdb
+fastapi
+pydantic
+dash
+plotly
+requests
+uvicorn

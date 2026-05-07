@@ -1,0 +1,19 @@
+{
+    "metrics": {
+        "test_mae": 0.0035610594002552206,
+        "test_rmse": 0.008020168744767178,
+        "test_mape": 39.52120705136718,
+        "skill_score": 0.9625611024701753
+    },
+    "baselines": {
+        "persistence": 0.12914876526453634,
+        "climatology": 0.1037400962237827,
+        "nwp": 0.09511656686520746
+    },
+    "params": {
+        "learning_rate": 0.09150423569345204,
+        "max_depth": 7,
+        "max_leaf_nodes": 21,
+        "min_samples_leaf": 97
+    }
+}
